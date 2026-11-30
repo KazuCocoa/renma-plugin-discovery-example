@@ -6,7 +6,7 @@
     ".codex-plugin/plugin.json": "sha256:ecd10d7de386073fe83b21d759adc855ca4a2fcd38fa59928cb937fdea37dd1a",
     "CATALOG.md": "sha256:a0e0eb6632b98b32ae98d09e565511a914002f2d6cda50bb94d1e44f172411b4",
     "catalog.json": "sha256:3c25f5c84c46b072ccc56f9b3eb65db2e512cdaccce6d17e31b1d0002f0d96f1",
-    "discover.ts": "sha256:7aff5de8b4138fa90ec9d3f70fcb0f0d1e138c7ecbb11a12391bc202b2a0b9b6",
+    "discover.ts": "sha256:a2edf49371e1c5295152929d41813a22d5e5acac63fe5ad1a8aaf94eebe9c2fd",
     "library/skills/change-summary/SKILL.md": "sha256:5dead51a333c0d5eeb2ff11bd7254c37fbea0647980c00bd8ff4a7711720bbb7",
     "library/skills/copy-a/SKILL.md": "sha256:1fee5df56bbfe534a10680611719b4697670fa5184ada9c9c86b7ebd3474e3c7",
     "library/skills/copy-b/SKILL.md": "sha256:61855eb3700e75947ded6de323359017165cfa345bc346aa69c1ad4c6d072479",
