@@ -1,0 +1,56 @@
+{
+  "skills/release-notes/SKILL.md": {
+    "scope": "docs",
+    "whenToUse": [
+      "Use for drafting a public changelog."
+    ],
+    "whenNotToUse": [
+      "Do not publish releases."
+    ]
+  },
+  "skills/change-summary/SKILL.md": {
+    "scope": "docs",
+    "whenToUse": [
+      "Use for a short internal summary."
+    ],
+    "whenNotToUse": [
+      "Exclude customer announcements."
+    ]
+  },
+  "skills/legacy-notes/SKILL.md": {
+    "scope": "docs",
+    "whenToUse": [
+      "Historical release notes only."
+    ],
+    "whenNotToUse": [
+      "Retired workflow."
+    ]
+  },
+  "skills/copy-a/SKILL.md": {
+    "scope": "docs",
+    "whenToUse": [
+      "Draft headings only."
+    ],
+    "whenNotToUse": [
+      "No publishing."
+    ]
+  },
+  "skills/copy-b/SKILL.md": {
+    "scope": "docs",
+    "whenToUse": [
+      "Draft titles only."
+    ],
+    "whenNotToUse": [
+      "No publishing."
+    ]
+  },
+  "skills/draft-audit/SKILL.md": {
+    "scope": "docs",
+    "whenToUse": [
+      "Unreviewed audit prototype."
+    ],
+    "whenNotToUse": [
+      "No publishing."
+    ]
+  }
+}
