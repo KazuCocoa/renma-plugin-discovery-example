@@ -1,0 +1,1798 @@
+{
+  "schemaVersion": "renma.readiness.v2",
+  "root": "<fixture-root>",
+  "scannedFileCount": 7,
+  "score": 75,
+  "level": "needs_attention",
+  "summary": {
+    "totalAssets": 6,
+    "ownedAssets": 6,
+    "unownedAssets": 0,
+    "ownershipCoveragePercent": 100,
+    "nodeCount": 6,
+    "edgeCount": 2,
+    "resolvedEdges": 2,
+    "unresolvedEdges": 0,
+    "graphResolutionPercent": 100,
+    "diagnosticCounts": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "workflow": {
+      "skillEntrypoints": 6,
+      "checks": 6,
+      "pass": 3,
+      "warn": 3,
+      "fail": 0,
+      "readinessPercent": 50
+    },
+    "contextLens": {
+      "enabled": true,
+      "detected": false,
+      "totalLensCount": 0,
+      "validLensCount": 0,
+      "invalidLensCount": 0,
+      "diagnosticCounts": {
+        "error": 0,
+        "warning": 0,
+        "info": 0
+      },
+      "definitionPaths": [],
+      "targetReferences": [],
+      "targetPaths": [],
+      "unresolvedTargetReferences": [],
+      "scopeSummary": [],
+      "lenses": []
+    },
+    "securityPosture": {
+      "totalSecurityFindings": 0,
+      "riskClasses": {
+        "violation": 0,
+        "suspicious": 0,
+        "advisory": 0,
+        "unclassified": 0
+      },
+      "severities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "highOrCritical": 0,
+      "topFindingIds": []
+    },
+    "securityPolicyInventory": {
+      "totalPolicyAssets": 6,
+      "assetsWithLocalPolicyMetadata": 0,
+      "assetsWithInheritedPolicy": 0,
+      "assetsWithEffectivePolicy": 0,
+      "assetsWithoutEffectivePolicy": 6,
+      "policySources": {
+        "local": 0,
+        "security_profile": 0,
+        "repository_config": 0,
+        "owning_skill": 0,
+        "owning_asset": 0
+      },
+      "assetKinds": {
+        "skill": 6,
+        "context": 0,
+        "context_lens": 0,
+        "agent": 0,
+        "profile": 0,
+        "reference": 0,
+        "example": 0,
+        "script": 0,
+        "asset": 0,
+        "config": 0,
+        "unknown": 0
+      },
+      "networkAllowed": {
+        "true": 0,
+        "false": 0,
+        "unspecified": 6
+      },
+      "externalUploadAllowed": {
+        "true": 0,
+        "false": 0,
+        "unspecified": 6
+      },
+      "externalUploadGovernance": {
+        "denied": 0,
+        "allowedApprovalRequired": 0,
+        "allowedNoApprovalRequired": 0,
+        "allowedApprovalUnspecified": 0,
+        "unspecified": 6
+      },
+      "secretsAllowed": {
+        "true": 0,
+        "false": 0,
+        "unspecified": 6
+      },
+      "humanApprovalRequired": {
+        "true": 0,
+        "false": 0,
+        "unspecified": 6
+      },
+      "approvedNetworkDestinationCount": 0,
+      "approvedUploadDestinationCount": 0,
+      "forbiddenInputCount": 0,
+      "disallowedCommandCount": 0,
+      "securityProfiles": {
+        "referenced": 0,
+        "resolved": 0,
+        "missing": 0,
+        "cyclic": 0,
+        "none": 6,
+        "names": []
+      },
+      "topApprovedNetworkDestinations": [],
+      "topApprovedUploadDestinations": [],
+      "topForbiddenInputs": [],
+      "assetsWithoutEffectivePolicyList": [
+        {
+          "path": "skills/change-summary/SKILL.md",
+          "kind": "skill"
+        },
+        {
+          "path": "skills/copy-a/SKILL.md",
+          "kind": "skill"
+        },
+        {
+          "path": "skills/copy-b/SKILL.md",
+          "kind": "skill"
+        },
+        {
+          "path": "skills/draft-audit/SKILL.md",
+          "kind": "skill"
+        },
+        {
+          "path": "skills/legacy-notes/SKILL.md",
+          "kind": "skill"
+        },
+        {
+          "path": "skills/release-notes/SKILL.md",
+          "kind": "skill"
+        }
+      ]
+    },
+    "skillDiscovery": {
+      "adoptionState": "partial",
+      "publishedEntrypointCount": 1,
+      "routeEligibleSkillCount": 3,
+      "reachableSkillCount": 1,
+      "notReachedSkillCount": 2,
+      "unroutedSkillCount": 2,
+      "usableRouteCount": 0,
+      "unusableRouteCount": 0,
+      "unresolvedRouteCount": 0,
+      "cycleComponentCount": 0
+    }
+  },
+  "checks": [
+    {
+      "id": "diagnostics.errors",
+      "title": "Diagnostic errors",
+      "status": "pass",
+      "severity": "info",
+      "summary": "No error diagnostics were reported."
+    },
+    {
+      "id": "specification.agent_skills",
+      "title": "Agent Skills specification",
+      "status": "pass",
+      "severity": "info",
+      "summary": "6/6 Skill entrypoints pass Agent Skills validation."
+    },
+    {
+      "id": "security.blocking",
+      "title": "Blocking security findings",
+      "status": "pass",
+      "severity": "info",
+      "summary": "No high or critical security findings were reported."
+    },
+    {
+      "id": "ownership.coverage",
+      "title": "Ownership coverage",
+      "status": "pass",
+      "severity": "info",
+      "summary": "All cataloged assets have an effective owner."
+    },
+    {
+      "id": "graph.unresolved_edges",
+      "title": "Unresolved graph edges",
+      "status": "pass",
+      "severity": "info",
+      "summary": "All declared graph edges resolve."
+    },
+    {
+      "id": "workflow.context_closure",
+      "title": "Workflow context closure",
+      "status": "pass",
+      "severity": "info",
+      "summary": "All skill required context references resolve to usable assets."
+    },
+    {
+      "id": "workflow.optional_context",
+      "title": "Workflow optional context",
+      "status": "pass",
+      "severity": "info",
+      "summary": "No optional workflow context references were declared."
+    },
+    {
+      "id": "workflow.clarity",
+      "title": "Workflow clarity",
+      "status": "warn",
+      "severity": "warning",
+      "summary": "30 workflow clarity findings matched skill entrypoints.",
+      "evidence": [
+        {
+          "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+          "path": "skills/change-summary/SKILL.md",
+          "message": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+        },
+        {
+          "id": "QUAL-MISSING-ROUTING-CLARITY",
+          "path": "skills/change-summary/SKILL.md",
+          "message": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+        },
+        {
+          "id": "QUAL-MISSING-EXAMPLES",
+          "path": "skills/change-summary/SKILL.md",
+          "message": "Add examples that show representative inputs, outputs, or behavior."
+        },
+        {
+          "id": "QUAL-MISSING-PREFLIGHT",
+          "path": "skills/change-summary/SKILL.md",
+          "message": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+        },
+        {
+          "id": "QUAL-MISSING-VERIFICATION",
+          "path": "skills/change-summary/SKILL.md",
+          "message": "State how to verify success with a command, check, or observable result."
+        },
+        {
+          "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+          "path": "skills/copy-a/SKILL.md",
+          "message": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+        },
+        {
+          "id": "QUAL-MISSING-ROUTING-CLARITY",
+          "path": "skills/copy-a/SKILL.md",
+          "message": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+        },
+        {
+          "id": "QUAL-MISSING-EXAMPLES",
+          "path": "skills/copy-a/SKILL.md",
+          "message": "Add examples that show representative inputs, outputs, or behavior."
+        },
+        {
+          "id": "QUAL-MISSING-PREFLIGHT",
+          "path": "skills/copy-a/SKILL.md",
+          "message": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+        },
+        {
+          "id": "QUAL-MISSING-VERIFICATION",
+          "path": "skills/copy-a/SKILL.md",
+          "message": "State how to verify success with a command, check, or observable result."
+        },
+        {
+          "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+          "path": "skills/copy-b/SKILL.md",
+          "message": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+        },
+        {
+          "id": "QUAL-MISSING-ROUTING-CLARITY",
+          "path": "skills/copy-b/SKILL.md",
+          "message": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+        },
+        {
+          "id": "QUAL-MISSING-EXAMPLES",
+          "path": "skills/copy-b/SKILL.md",
+          "message": "Add examples that show representative inputs, outputs, or behavior."
+        },
+        {
+          "id": "QUAL-MISSING-PREFLIGHT",
+          "path": "skills/copy-b/SKILL.md",
+          "message": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+        },
+        {
+          "id": "QUAL-MISSING-VERIFICATION",
+          "path": "skills/copy-b/SKILL.md",
+          "message": "State how to verify success with a command, check, or observable result."
+        },
+        {
+          "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+          "path": "skills/draft-audit/SKILL.md",
+          "message": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+        },
+        {
+          "id": "QUAL-MISSING-ROUTING-CLARITY",
+          "path": "skills/draft-audit/SKILL.md",
+          "message": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+        },
+        {
+          "id": "QUAL-MISSING-EXAMPLES",
+          "path": "skills/draft-audit/SKILL.md",
+          "message": "Add examples that show representative inputs, outputs, or behavior."
+        },
+        {
+          "id": "QUAL-MISSING-PREFLIGHT",
+          "path": "skills/draft-audit/SKILL.md",
+          "message": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+        },
+        {
+          "id": "QUAL-MISSING-VERIFICATION",
+          "path": "skills/draft-audit/SKILL.md",
+          "message": "State how to verify success with a command, check, or observable result."
+        },
+        {
+          "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+          "path": "skills/legacy-notes/SKILL.md",
+          "message": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+        },
+        {
+          "id": "QUAL-MISSING-ROUTING-CLARITY",
+          "path": "skills/legacy-notes/SKILL.md",
+          "message": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+        },
+        {
+          "id": "QUAL-MISSING-EXAMPLES",
+          "path": "skills/legacy-notes/SKILL.md",
+          "message": "Add examples that show representative inputs, outputs, or behavior."
+        },
+        {
+          "id": "QUAL-MISSING-PREFLIGHT",
+          "path": "skills/legacy-notes/SKILL.md",
+          "message": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+        },
+        {
+          "id": "QUAL-MISSING-VERIFICATION",
+          "path": "skills/legacy-notes/SKILL.md",
+          "message": "State how to verify success with a command, check, or observable result."
+        },
+        {
+          "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+          "path": "skills/release-notes/SKILL.md",
+          "message": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+        },
+        {
+          "id": "QUAL-MISSING-ROUTING-CLARITY",
+          "path": "skills/release-notes/SKILL.md",
+          "message": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+        },
+        {
+          "id": "QUAL-MISSING-EXAMPLES",
+          "path": "skills/release-notes/SKILL.md",
+          "message": "Add examples that show representative inputs, outputs, or behavior."
+        },
+        {
+          "id": "QUAL-MISSING-PREFLIGHT",
+          "path": "skills/release-notes/SKILL.md",
+          "message": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+        },
+        {
+          "id": "QUAL-MISSING-VERIFICATION",
+          "path": "skills/release-notes/SKILL.md",
+          "message": "State how to verify success with a command, check, or observable result."
+        }
+      ]
+    },
+    {
+      "id": "workflow.required_inputs",
+      "title": "Workflow required inputs",
+      "status": "warn",
+      "severity": "warning",
+      "summary": "6 workflow required-input findings matched skill entrypoints.",
+      "evidence": [
+        {
+          "id": "QUAL-MISSING-REQUIRED-INPUTS",
+          "path": "skills/change-summary/SKILL.md",
+          "message": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start."
+        },
+        {
+          "id": "QUAL-MISSING-REQUIRED-INPUTS",
+          "path": "skills/copy-a/SKILL.md",
+          "message": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start."
+        },
+        {
+          "id": "QUAL-MISSING-REQUIRED-INPUTS",
+          "path": "skills/copy-b/SKILL.md",
+          "message": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start."
+        },
+        {
+          "id": "QUAL-MISSING-REQUIRED-INPUTS",
+          "path": "skills/draft-audit/SKILL.md",
+          "message": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start."
+        },
+        {
+          "id": "QUAL-MISSING-REQUIRED-INPUTS",
+          "path": "skills/legacy-notes/SKILL.md",
+          "message": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start."
+        },
+        {
+          "id": "QUAL-MISSING-REQUIRED-INPUTS",
+          "path": "skills/release-notes/SKILL.md",
+          "message": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start."
+        }
+      ]
+    },
+    {
+      "id": "workflow.completion_criteria",
+      "title": "Workflow completion criteria",
+      "status": "warn",
+      "severity": "warning",
+      "summary": "6 workflow completion-criteria findings matched skill entrypoints.",
+      "evidence": [
+        {
+          "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+          "path": "skills/change-summary/SKILL.md",
+          "message": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete."
+        },
+        {
+          "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+          "path": "skills/copy-a/SKILL.md",
+          "message": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete."
+        },
+        {
+          "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+          "path": "skills/copy-b/SKILL.md",
+          "message": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete."
+        },
+        {
+          "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+          "path": "skills/draft-audit/SKILL.md",
+          "message": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete."
+        },
+        {
+          "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+          "path": "skills/legacy-notes/SKILL.md",
+          "message": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete."
+        },
+        {
+          "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+          "path": "skills/release-notes/SKILL.md",
+          "message": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete."
+        }
+      ]
+    },
+    {
+      "id": "context_lens.governance",
+      "title": "Context Lens governance",
+      "status": "pass",
+      "severity": "info",
+      "summary": "No context lens definitions were detected."
+    },
+    {
+      "id": "assets.lifecycle",
+      "title": "Asset lifecycle",
+      "status": "pass",
+      "severity": "info",
+      "summary": "1 intentionally retained deprecated or archived asset cataloged; inactive assets do not reduce Readiness merely by existing.",
+      "evidence": [
+        {
+          "id": "skill.legacy-notes",
+          "path": "skills/legacy-notes/SKILL.md",
+          "message": "Asset status is deprecated."
+        }
+      ]
+    },
+    {
+      "id": "assets.freshness",
+      "title": "Asset freshness",
+      "status": "pass",
+      "severity": "info",
+      "summary": "No expired, overdue, or invalid freshness metadata was found."
+    },
+    {
+      "id": "assets.minimum_inventory",
+      "title": "Minimum inventory",
+      "status": "pass",
+      "severity": "info",
+      "summary": "6 cataloged assets found."
+    },
+    {
+      "id": "workflow.skills_focused",
+      "title": "Focused skill workflows",
+      "status": "pass",
+      "severity": "info",
+      "summary": "Skill entrypoints are focused, discoverable workflows that use progressive disclosure appropriately."
+    },
+    {
+      "id": "skills.support_integrity",
+      "title": "Skill support integrity",
+      "status": "pass",
+      "severity": "info",
+      "summary": "Explicitly referenced Skill support exists and is inspectable as regular repository content."
+    },
+    {
+      "id": "layout.context_root",
+      "title": "Canonical context root",
+      "status": "pass",
+      "severity": "info",
+      "summary": "Context assets and declared context paths use canonical roots."
+    },
+    {
+      "id": "layout.helper_root",
+      "title": "Canonical helper root",
+      "status": "pass",
+      "severity": "info",
+      "summary": "Shared helpers use tools/** and Skill-specific scripts may remain local."
+    },
+    {
+      "id": "paths.helper_commands",
+      "title": "Helper command paths",
+      "status": "pass",
+      "severity": "info",
+      "summary": "Markdown helper commands resolve to tools/** or valid Skill-local scripts."
+    },
+    {
+      "id": "docs.layout_consistency",
+      "title": "Layout documentation consistency",
+      "status": "pass",
+      "severity": "info",
+      "summary": "Repository docs describe canonical Skill roots, valid local support, governed Context Assets, and shared helpers consistently."
+    },
+    {
+      "id": "discovery.publication",
+      "title": "Skill Discovery publication",
+      "status": "warn",
+      "severity": "warning",
+      "summary": "1 effective published entrypoint; 1 explicit publication warning require review.",
+      "evidence": [
+        {
+          "id": "DISCOVERY-ENTRYPOINT-WITHOUT-USABLE-BOUNDARIES",
+          "path": "skills/release-notes/SKILL.md",
+          "message": "Published entrypoint \"skill.release-notes\" lacks deterministic first-hop boundary evidence for: positive usage boundary. Improve the source Skill's bounded responsibility; do not remove publication solely to suppress this warning."
+        }
+      ]
+    },
+    {
+      "id": "discovery.route_validity",
+      "title": "Skill Discovery route validity",
+      "status": "pass",
+      "severity": "info",
+      "summary": "0 usable continuation routes and no unusable declarations."
+    },
+    {
+      "id": "discovery.coverage",
+      "title": "Skill Discovery coverage",
+      "status": "pass",
+      "severity": "info",
+      "summary": "1 reachable and 2 not-reached eligible Skills are descriptive only because repository-wide Skill Discovery is not adopted."
+    },
+    {
+      "id": "discovery.unrouted_skills",
+      "title": "Unrouted Discovery-eligible Skills",
+      "status": "pass",
+      "severity": "info",
+      "summary": "2 eligible Skills are unpublished with no incoming usable continuation; this is descriptive because repository-wide Discovery is not adopted, and standalone Skills may be intentionally independent."
+    },
+    {
+      "id": "discovery.cycle_review",
+      "title": "Skill Discovery cycle review",
+      "status": "pass",
+      "severity": "info",
+      "summary": "No cyclic usable continuation components require review."
+    }
+  ],
+  "findings": [
+    {
+      "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+      "title": "Skill lacks negative routing guidance",
+      "category": "structure",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/change-summary/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# change-summary"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+    },
+    {
+      "id": "QUAL-MISSING-ROUTING-CLARITY",
+      "title": "Skill lacks routing clarity",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/change-summary/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# change-summary"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+    },
+    {
+      "id": "QUAL-MISSING-EXAMPLES",
+      "title": "Skill lacks examples",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/change-summary/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# change-summary"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add examples that show representative inputs, outputs, or behavior."
+    },
+    {
+      "id": "QUAL-MISSING-PREFLIGHT",
+      "title": "Skill lacks a preflight step",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/change-summary/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# change-summary"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+    },
+    {
+      "id": "QUAL-MISSING-REQUIRED-INPUTS",
+      "title": "Skill does not state required inputs",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/change-summary/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# change-summary"
+      },
+      "whyItMatters": "Agents need explicit input requirements before starting a workflow. Missing required inputs can cause the agent to guess targets, assume permissions, or start without enough repository context.",
+      "remediation": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide whether the workflow can run for the current task."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill entrypoint either documents required inputs or explicitly states that no special inputs are required."
+        }
+      ],
+      "llmHint": "Add a concise Required inputs or Prerequisites section to this SKILL.md. State user-provided inputs, target files, repository state, permissions, credentials, and environment assumptions needed before the workflow starts. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+      "title": "Skill does not state completion criteria",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/change-summary/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# change-summary"
+      },
+      "whyItMatters": "Agents need explicit completion criteria before finishing a workflow. Missing completion criteria can cause incomplete delivery, unnecessary follow-up work, or inconsistent final responses.",
+      "remediation": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide task-specific success at runtime."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill workflow entrypoint documents completion criteria."
+        }
+      ],
+      "llmHint": "Add a concise Completion criteria, Success requirements, Deliverables, or Final response section to this SKILL.md. State the observable outputs, checks, or final-response conditions that mean the workflow is complete. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-VERIFICATION",
+      "title": "Skill lacks verification guidance",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/change-summary/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# change-summary"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "State how to verify success with a command, check, or observable result."
+    },
+    {
+      "id": "META-DUPLICATE-ASSET-ID",
+      "title": "Duplicate asset id",
+      "category": "maintenance",
+      "severity": "medium",
+      "confidence": "high",
+      "evidence": {
+        "path": "skills/copy-a/SKILL.md",
+        "startLine": 5,
+        "endLine": 5,
+        "snippet": "  renma.id: skill.duplicate"
+      },
+      "whyItMatters": "Asset ids make skills, contexts, and support assets referenceable across the repository. Duplicate ids make dependency validation, ownership, and agent-readable cataloging ambiguous.",
+      "remediation": "Give each asset a unique stable id. If the assets represent the same source-of-truth knowledge, merge or deprecate one of them. If they are distinct, rename one id to reflect its actual scope.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not introduce runtime context resolution."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not create prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma call an LLM."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not automatically rewrite ids during scan."
+        },
+        {
+          "kind": "allowed_change",
+          "text": "Update declared references through a reviewable patch after renaming an id."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma catalog.",
+          "command": "renma catalog",
+          "expected": "Catalog output resolves relevant assets and dependencies."
+        },
+        {
+          "text": "Run any project-specific validation checks that apply to this repository."
+        },
+        {
+          "text": "Confirm each asset id is unique and references still point to the intended asset."
+        }
+      ],
+      "llmHint": "Find all assets with id \"skill.duplicate\", compare their scope and metadata, and propose a merge/deprecation path or unique replacement ids. Duplicate paths: skills/copy-a/SKILL.md, skills/copy-b/SKILL.md Observed fact: The file is a Skill entrypoint under the recognized skills/** root. Deterministic interpretation: matched skill-entrypoint with independent scope. Permitted repair: follow the diagnostic remediation while preserving declared semantics and repository boundaries. Human decision still required: confirm any owner, policy, lifecycle, or placement intent that repository evidence does not declare. Verification: rerun renma scan . --fail-on high --format json after an intended change.",
+      "details": {
+        "assetId": "skill.duplicate",
+        "duplicatePaths": [
+          "skills/copy-a/SKILL.md",
+          "skills/copy-b/SKILL.md"
+        ],
+        "sourcePath": "skills/copy-a/SKILL.md",
+        "classification": {
+          "kind": "skill",
+          "scope": "independent",
+          "matchedRule": "skill-entrypoint",
+          "reasonCode": "under-canonical-skill-root",
+          "reason": "The file is a Skill entrypoint under the recognized skills/** root.",
+          "recognizedRoot": "skills"
+        }
+      }
+    },
+    {
+      "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+      "title": "Skill lacks negative routing guidance",
+      "category": "structure",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-a/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-a"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+    },
+    {
+      "id": "QUAL-MISSING-ROUTING-CLARITY",
+      "title": "Skill lacks routing clarity",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-a/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-a"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+    },
+    {
+      "id": "QUAL-MISSING-EXAMPLES",
+      "title": "Skill lacks examples",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-a/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-a"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add examples that show representative inputs, outputs, or behavior."
+    },
+    {
+      "id": "QUAL-MISSING-PREFLIGHT",
+      "title": "Skill lacks a preflight step",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-a/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-a"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+    },
+    {
+      "id": "QUAL-MISSING-REQUIRED-INPUTS",
+      "title": "Skill does not state required inputs",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-a/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-a"
+      },
+      "whyItMatters": "Agents need explicit input requirements before starting a workflow. Missing required inputs can cause the agent to guess targets, assume permissions, or start without enough repository context.",
+      "remediation": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide whether the workflow can run for the current task."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill entrypoint either documents required inputs or explicitly states that no special inputs are required."
+        }
+      ],
+      "llmHint": "Add a concise Required inputs or Prerequisites section to this SKILL.md. State user-provided inputs, target files, repository state, permissions, credentials, and environment assumptions needed before the workflow starts. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+      "title": "Skill does not state completion criteria",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-a/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-a"
+      },
+      "whyItMatters": "Agents need explicit completion criteria before finishing a workflow. Missing completion criteria can cause incomplete delivery, unnecessary follow-up work, or inconsistent final responses.",
+      "remediation": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide task-specific success at runtime."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill workflow entrypoint documents completion criteria."
+        }
+      ],
+      "llmHint": "Add a concise Completion criteria, Success requirements, Deliverables, or Final response section to this SKILL.md. State the observable outputs, checks, or final-response conditions that mean the workflow is complete. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-VERIFICATION",
+      "title": "Skill lacks verification guidance",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-a/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-a"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "State how to verify success with a command, check, or observable result."
+    },
+    {
+      "id": "META-DUPLICATE-ASSET-ID",
+      "title": "Duplicate asset id",
+      "category": "maintenance",
+      "severity": "medium",
+      "confidence": "high",
+      "evidence": {
+        "path": "skills/copy-b/SKILL.md",
+        "startLine": 5,
+        "endLine": 5,
+        "snippet": "  renma.id: skill.duplicate"
+      },
+      "whyItMatters": "Asset ids make skills, contexts, and support assets referenceable across the repository. Duplicate ids make dependency validation, ownership, and agent-readable cataloging ambiguous.",
+      "remediation": "Give each asset a unique stable id. If the assets represent the same source-of-truth knowledge, merge or deprecate one of them. If they are distinct, rename one id to reflect its actual scope.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not introduce runtime context resolution."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not create prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma call an LLM."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not automatically rewrite ids during scan."
+        },
+        {
+          "kind": "allowed_change",
+          "text": "Update declared references through a reviewable patch after renaming an id."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma catalog.",
+          "command": "renma catalog",
+          "expected": "Catalog output resolves relevant assets and dependencies."
+        },
+        {
+          "text": "Run any project-specific validation checks that apply to this repository."
+        },
+        {
+          "text": "Confirm each asset id is unique and references still point to the intended asset."
+        }
+      ],
+      "llmHint": "Find all assets with id \"skill.duplicate\", compare their scope and metadata, and propose a merge/deprecation path or unique replacement ids. Duplicate paths: skills/copy-a/SKILL.md, skills/copy-b/SKILL.md Observed fact: The file is a Skill entrypoint under the recognized skills/** root. Deterministic interpretation: matched skill-entrypoint with independent scope. Permitted repair: follow the diagnostic remediation while preserving declared semantics and repository boundaries. Human decision still required: confirm any owner, policy, lifecycle, or placement intent that repository evidence does not declare. Verification: rerun renma scan . --fail-on high --format json after an intended change.",
+      "details": {
+        "assetId": "skill.duplicate",
+        "duplicatePaths": [
+          "skills/copy-a/SKILL.md",
+          "skills/copy-b/SKILL.md"
+        ],
+        "sourcePath": "skills/copy-b/SKILL.md",
+        "classification": {
+          "kind": "skill",
+          "scope": "independent",
+          "matchedRule": "skill-entrypoint",
+          "reasonCode": "under-canonical-skill-root",
+          "reason": "The file is a Skill entrypoint under the recognized skills/** root.",
+          "recognizedRoot": "skills"
+        }
+      }
+    },
+    {
+      "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+      "title": "Skill lacks negative routing guidance",
+      "category": "structure",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-b/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-b"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+    },
+    {
+      "id": "QUAL-MISSING-ROUTING-CLARITY",
+      "title": "Skill lacks routing clarity",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-b/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-b"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+    },
+    {
+      "id": "QUAL-MISSING-EXAMPLES",
+      "title": "Skill lacks examples",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-b/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-b"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add examples that show representative inputs, outputs, or behavior."
+    },
+    {
+      "id": "QUAL-MISSING-PREFLIGHT",
+      "title": "Skill lacks a preflight step",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-b/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-b"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+    },
+    {
+      "id": "QUAL-MISSING-REQUIRED-INPUTS",
+      "title": "Skill does not state required inputs",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-b/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-b"
+      },
+      "whyItMatters": "Agents need explicit input requirements before starting a workflow. Missing required inputs can cause the agent to guess targets, assume permissions, or start without enough repository context.",
+      "remediation": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide whether the workflow can run for the current task."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill entrypoint either documents required inputs or explicitly states that no special inputs are required."
+        }
+      ],
+      "llmHint": "Add a concise Required inputs or Prerequisites section to this SKILL.md. State user-provided inputs, target files, repository state, permissions, credentials, and environment assumptions needed before the workflow starts. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+      "title": "Skill does not state completion criteria",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-b/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-b"
+      },
+      "whyItMatters": "Agents need explicit completion criteria before finishing a workflow. Missing completion criteria can cause incomplete delivery, unnecessary follow-up work, or inconsistent final responses.",
+      "remediation": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide task-specific success at runtime."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill workflow entrypoint documents completion criteria."
+        }
+      ],
+      "llmHint": "Add a concise Completion criteria, Success requirements, Deliverables, or Final response section to this SKILL.md. State the observable outputs, checks, or final-response conditions that mean the workflow is complete. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-VERIFICATION",
+      "title": "Skill lacks verification guidance",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/copy-b/SKILL.md",
+        "startLine": 12,
+        "endLine": 12,
+        "snippet": "# copy-b"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "State how to verify success with a command, check, or observable result."
+    },
+    {
+      "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+      "title": "Skill lacks negative routing guidance",
+      "category": "structure",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/draft-audit/SKILL.md",
+        "startLine": 11,
+        "endLine": 11,
+        "snippet": "# draft-audit"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+    },
+    {
+      "id": "QUAL-MISSING-ROUTING-CLARITY",
+      "title": "Skill lacks routing clarity",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/draft-audit/SKILL.md",
+        "startLine": 11,
+        "endLine": 11,
+        "snippet": "# draft-audit"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+    },
+    {
+      "id": "QUAL-MISSING-EXAMPLES",
+      "title": "Skill lacks examples",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/draft-audit/SKILL.md",
+        "startLine": 11,
+        "endLine": 11,
+        "snippet": "# draft-audit"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add examples that show representative inputs, outputs, or behavior."
+    },
+    {
+      "id": "QUAL-MISSING-PREFLIGHT",
+      "title": "Skill lacks a preflight step",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/draft-audit/SKILL.md",
+        "startLine": 11,
+        "endLine": 11,
+        "snippet": "# draft-audit"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+    },
+    {
+      "id": "QUAL-MISSING-REQUIRED-INPUTS",
+      "title": "Skill does not state required inputs",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/draft-audit/SKILL.md",
+        "startLine": 11,
+        "endLine": 11,
+        "snippet": "# draft-audit"
+      },
+      "whyItMatters": "Agents need explicit input requirements before starting a workflow. Missing required inputs can cause the agent to guess targets, assume permissions, or start without enough repository context.",
+      "remediation": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide whether the workflow can run for the current task."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill entrypoint either documents required inputs or explicitly states that no special inputs are required."
+        }
+      ],
+      "llmHint": "Add a concise Required inputs or Prerequisites section to this SKILL.md. State user-provided inputs, target files, repository state, permissions, credentials, and environment assumptions needed before the workflow starts. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+      "title": "Skill does not state completion criteria",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/draft-audit/SKILL.md",
+        "startLine": 11,
+        "endLine": 11,
+        "snippet": "# draft-audit"
+      },
+      "whyItMatters": "Agents need explicit completion criteria before finishing a workflow. Missing completion criteria can cause incomplete delivery, unnecessary follow-up work, or inconsistent final responses.",
+      "remediation": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide task-specific success at runtime."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill workflow entrypoint documents completion criteria."
+        }
+      ],
+      "llmHint": "Add a concise Completion criteria, Success requirements, Deliverables, or Final response section to this SKILL.md. State the observable outputs, checks, or final-response conditions that mean the workflow is complete. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-VERIFICATION",
+      "title": "Skill lacks verification guidance",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/draft-audit/SKILL.md",
+        "startLine": 11,
+        "endLine": 11,
+        "snippet": "# draft-audit"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "State how to verify success with a command, check, or observable result."
+    },
+    {
+      "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+      "title": "Skill lacks negative routing guidance",
+      "category": "structure",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/legacy-notes/SKILL.md",
+        "startLine": 13,
+        "endLine": 13,
+        "snippet": "# legacy-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+    },
+    {
+      "id": "QUAL-MISSING-ROUTING-CLARITY",
+      "title": "Skill lacks routing clarity",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/legacy-notes/SKILL.md",
+        "startLine": 13,
+        "endLine": 13,
+        "snippet": "# legacy-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+    },
+    {
+      "id": "QUAL-MISSING-EXAMPLES",
+      "title": "Skill lacks examples",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/legacy-notes/SKILL.md",
+        "startLine": 13,
+        "endLine": 13,
+        "snippet": "# legacy-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add examples that show representative inputs, outputs, or behavior."
+    },
+    {
+      "id": "QUAL-MISSING-PREFLIGHT",
+      "title": "Skill lacks a preflight step",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/legacy-notes/SKILL.md",
+        "startLine": 13,
+        "endLine": 13,
+        "snippet": "# legacy-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+    },
+    {
+      "id": "QUAL-MISSING-REQUIRED-INPUTS",
+      "title": "Skill does not state required inputs",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/legacy-notes/SKILL.md",
+        "startLine": 13,
+        "endLine": 13,
+        "snippet": "# legacy-notes"
+      },
+      "whyItMatters": "Agents need explicit input requirements before starting a workflow. Missing required inputs can cause the agent to guess targets, assume permissions, or start without enough repository context.",
+      "remediation": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide whether the workflow can run for the current task."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill entrypoint either documents required inputs or explicitly states that no special inputs are required."
+        }
+      ],
+      "llmHint": "Add a concise Required inputs or Prerequisites section to this SKILL.md. State user-provided inputs, target files, repository state, permissions, credentials, and environment assumptions needed before the workflow starts. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+      "title": "Skill does not state completion criteria",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/legacy-notes/SKILL.md",
+        "startLine": 13,
+        "endLine": 13,
+        "snippet": "# legacy-notes"
+      },
+      "whyItMatters": "Agents need explicit completion criteria before finishing a workflow. Missing completion criteria can cause incomplete delivery, unnecessary follow-up work, or inconsistent final responses.",
+      "remediation": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide task-specific success at runtime."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill workflow entrypoint documents completion criteria."
+        }
+      ],
+      "llmHint": "Add a concise Completion criteria, Success requirements, Deliverables, or Final response section to this SKILL.md. State the observable outputs, checks, or final-response conditions that mean the workflow is complete. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-VERIFICATION",
+      "title": "Skill lacks verification guidance",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/legacy-notes/SKILL.md",
+        "startLine": 13,
+        "endLine": 13,
+        "snippet": "# legacy-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "State how to verify success with a command, check, or observable result."
+    },
+    {
+      "id": "QUAL-MISSING-NEGATIVE-ROUTING",
+      "title": "Skill lacks negative routing guidance",
+      "category": "structure",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/release-notes/SKILL.md",
+        "startLine": 14,
+        "endLine": 14,
+        "snippet": "# release-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a DO NOT USE FOR or non-goals section so agents know when to choose another path."
+    },
+    {
+      "id": "QUAL-MISSING-ROUTING-CLARITY",
+      "title": "Skill lacks routing clarity",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/release-notes/SKILL.md",
+        "startLine": 14,
+        "endLine": 14,
+        "snippet": "# release-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add concise routing language: when to use the skill, whether it invokes other skills, or whether it is a utility skill for single operations."
+    },
+    {
+      "id": "QUAL-MISSING-EXAMPLES",
+      "title": "Skill lacks examples",
+      "category": "quality",
+      "severity": "low",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/release-notes/SKILL.md",
+        "startLine": 14,
+        "endLine": 14,
+        "snippet": "# release-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add examples that show representative inputs, outputs, or behavior."
+    },
+    {
+      "id": "QUAL-MISSING-PREFLIGHT",
+      "title": "Skill lacks a preflight step",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/release-notes/SKILL.md",
+        "startLine": 14,
+        "endLine": 14,
+        "snippet": "# release-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "Add a preflight section that captures environment, permissions, target files, and assumptions before acting."
+    },
+    {
+      "id": "QUAL-MISSING-REQUIRED-INPUTS",
+      "title": "Skill does not state required inputs",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/release-notes/SKILL.md",
+        "startLine": 14,
+        "endLine": 14,
+        "snippet": "# release-notes"
+      },
+      "whyItMatters": "Agents need explicit input requirements before starting a workflow. Missing required inputs can cause the agent to guess targets, assume permissions, or start without enough repository context.",
+      "remediation": "Add a Required inputs or Prerequisites section that states the user-provided inputs, target files, repository state, permissions, credentials, or environment assumptions needed before the workflow can start.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide whether the workflow can run for the current task."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill entrypoint either documents required inputs or explicitly states that no special inputs are required."
+        }
+      ],
+      "llmHint": "Add a concise Required inputs or Prerequisites section to this SKILL.md. State user-provided inputs, target files, repository state, permissions, credentials, and environment assumptions needed before the workflow starts. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-COMPLETION-CRITERIA",
+      "title": "Skill does not state completion criteria",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/release-notes/SKILL.md",
+        "startLine": 14,
+        "endLine": 14,
+        "snippet": "# release-notes"
+      },
+      "whyItMatters": "Agents need explicit completion criteria before finishing a workflow. Missing completion criteria can cause incomplete delivery, unnecessary follow-up work, or inconsistent final responses.",
+      "remediation": "Add a Completion criteria, Success requirements, Deliverables, or Final response section that states the observable outputs or conditions that mean the workflow is complete.",
+      "repairConstraints": [
+        {
+          "kind": "must_not_change",
+          "text": "Do not infer runtime context."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not assemble prompt packages."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not require optional context selection."
+        },
+        {
+          "kind": "must_not_change",
+          "text": "Do not make Renma decide task-specific success at runtime."
+        },
+        {
+          "kind": "must_preserve",
+          "text": "Keep the skill as a static workflow entrypoint."
+        }
+      ],
+      "verificationSteps": [
+        {
+          "text": "Run renma scan.",
+          "command": "renma scan"
+        },
+        {
+          "text": "Run renma readiness.",
+          "command": "renma readiness",
+          "expected": "Readiness checks reflect the repaired repository state."
+        },
+        {
+          "text": "Confirm each skill workflow entrypoint documents completion criteria."
+        }
+      ],
+      "llmHint": "Add a concise Completion criteria, Success requirements, Deliverables, or Final response section to this SKILL.md. State the observable outputs, checks, or final-response conditions that mean the workflow is complete. Do not add runtime context selection or prompt assembly behavior."
+    },
+    {
+      "id": "QUAL-MISSING-VERIFICATION",
+      "title": "Skill lacks verification guidance",
+      "category": "quality",
+      "severity": "medium",
+      "confidence": "medium",
+      "evidence": {
+        "path": "skills/release-notes/SKILL.md",
+        "startLine": 14,
+        "endLine": 14,
+        "snippet": "# release-notes"
+      },
+      "whyItMatters": "Clear skill structure helps agents choose the right workflow and report useful evidence.",
+      "remediation": "State how to verify success with a command, check, or observable result."
+    }
+  ]
+}

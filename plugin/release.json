@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "sourceRevision": "38ecb946dde4f34e0c3bf313c4058671bfe46db4",
+  "files": {
+    ".claude-plugin/plugin.json": "sha256:ecd10d7de386073fe83b21d759adc855ca4a2fcd38fa59928cb937fdea37dd1a",
+    ".codex-plugin/plugin.json": "sha256:ecd10d7de386073fe83b21d759adc855ca4a2fcd38fa59928cb937fdea37dd1a",
+    "CATALOG.md": "sha256:a0e0eb6632b98b32ae98d09e565511a914002f2d6cda50bb94d1e44f172411b4",
+    "catalog.json": "sha256:db12226fc177d8c30de80c1694675418433b38b876292b09fadef9c366eae8f7",
+    "discover.ts": "sha256:93f1b3543a5bf2e301183fc1c8a308b4c93faefd38357d22a2bb580c4b4c3769",
+    "library/skills/change-summary/SKILL.md": "sha256:5dead51a333c0d5eeb2ff11bd7254c37fbea0647980c00bd8ff4a7711720bbb7",
+    "library/skills/copy-a/SKILL.md": "sha256:1fee5df56bbfe534a10680611719b4697670fa5184ada9c9c86b7ebd3474e3c7",
+    "library/skills/copy-b/SKILL.md": "sha256:61855eb3700e75947ded6de323359017165cfa345bc346aa69c1ad4c6d072479",
+    "library/skills/draft-audit/SKILL.md": "sha256:62f009f054f260e5e8c46728fd42267b91aeb78f4b734357350c80b48f60a5e1",
+    "library/skills/legacy-notes/SKILL.md": "sha256:07f99a0d9df2a4178f08d687850c580512f3d1a4604fb452ef83ad5accaa86f0",
+    "library/skills/release-notes/SKILL.md": "sha256:2b4683970cc24e65acc36d025c39537a8b997eff9a55971262634f96b3b74796",
+    "library/skills/release-notes/format.md": "sha256:6a04e04a61f023eb3c1273da0937d1c810469febcd322c5f9721931cf5f2d113",
+    "skills/discovery/SKILL.md": "sha256:9f2f65ecd8b33a6a94dc625fd083ab60d615cb41e8ba1cbcbf4d62e8543828ca"
+  }
+}

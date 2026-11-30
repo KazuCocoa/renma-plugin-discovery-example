@@ -1,0 +1,12 @@
+{
+  "name": "renma-plugin-discovery-example",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "test": "node --test test/*.test.ts",
+    "verify": "node plugin/discover.ts --verify"
+  }
+}

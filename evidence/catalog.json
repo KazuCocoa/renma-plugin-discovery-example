@@ -1,0 +1,1034 @@
+{
+  "schemaVersion": "renma.catalog.v1",
+  "root": "<fixture-root>",
+  "scannedFileCount": 7,
+  "catalog": {
+    "entries": [
+      {
+        "id": "skill.change-summary",
+        "sourcePath": "skills/change-summary/SKILL.md",
+        "contentHash": "sha256:5dead51a333c0d5eeb2ff11bd7254c37fbea0647980c00bd8ff4a7711720bbb7",
+        "sizeBytes": 343,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "release",
+            "changes",
+            "summary"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.change-summary",
+          "owner": "docs-team",
+          "status": "stable",
+          "lastReviewedAt": "2026-10-01"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.change-summary"
+          },
+          "owner": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"release\", \"changes\", \"summary\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.duplicate",
+        "sourcePath": "skills/copy-a/SKILL.md",
+        "contentHash": "sha256:1fee5df56bbfe534a10680611719b4697670fa5184ada9c9c86b7ebd3474e3c7",
+        "sizeBytes": 274,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "headings"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.duplicate",
+          "owner": "docs-team",
+          "status": "stable",
+          "lastReviewedAt": "2026-10-01"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.duplicate"
+          },
+          "owner": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"headings\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.duplicate",
+        "sourcePath": "skills/copy-b/SKILL.md",
+        "contentHash": "sha256:61855eb3700e75947ded6de323359017165cfa345bc346aa69c1ad4c6d072479",
+        "sizeBytes": 270,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "titles"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.duplicate",
+          "owner": "docs-team",
+          "status": "stable",
+          "lastReviewedAt": "2026-10-01"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.duplicate"
+          },
+          "owner": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"titles\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.draft-audit",
+        "sourcePath": "skills/draft-audit/SKILL.md",
+        "contentHash": "sha256:62f009f054f260e5e8c46728fd42267b91aeb78f4b734357350c80b48f60a5e1",
+        "sizeBytes": 266,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "release",
+            "audit"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.draft-audit",
+          "owner": "docs-team",
+          "status": "stable"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/draft-audit/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.draft-audit"
+          },
+          "owner": {
+            "path": "skills/draft-audit/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/draft-audit/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/draft-audit/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"release\", \"audit\"]'"
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.legacy-notes",
+        "sourcePath": "skills/legacy-notes/SKILL.md",
+        "contentHash": "sha256:07f99a0d9df2a4178f08d687850c580512f3d1a4604fb452ef83ad5accaa86f0",
+        "sizeBytes": 397,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "release",
+            "notes",
+            "changelog"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [
+            "skill.release-notes"
+          ],
+          "id": "skill.legacy-notes",
+          "owner": "docs-team",
+          "status": "deprecated",
+          "lastReviewedAt": "2026-10-01"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.legacy-notes"
+          },
+          "owner": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: deprecated"
+          },
+          "tags": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"release\", \"notes\", \"changelog\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          },
+          "superseded_by": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.superseded-by",
+            "startLine": 10,
+            "endLine": 10,
+            "raw": "  renma.superseded-by: '[\"skill.release-notes\"]'"
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": [],
+          "superseded_by": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.release-notes",
+        "sourcePath": "skills/release-notes/SKILL.md",
+        "contentHash": "sha256:2b4683970cc24e65acc36d025c39537a8b997eff9a55971262634f96b3b74796",
+        "sizeBytes": 474,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "release",
+            "notes",
+            "changelog"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.release-notes",
+          "owner": "docs-team",
+          "status": "stable",
+          "lastReviewedAt": "2026-10-01",
+          "requiresSkill": [
+            "skill.change-summary"
+          ]
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.release-notes"
+          },
+          "owner": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"release\", \"notes\", \"changelog\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          },
+          "requires_skill": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.requires-skill",
+            "startLine": 11,
+            "endLine": 11,
+            "raw": "  renma.requires-skill: '[\"skill.change-summary\"]'"
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": [],
+          "requires_skill": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      }
+    ],
+    "assets": [
+      {
+        "id": "skill.change-summary",
+        "sourcePath": "skills/change-summary/SKILL.md",
+        "contentHash": "sha256:5dead51a333c0d5eeb2ff11bd7254c37fbea0647980c00bd8ff4a7711720bbb7",
+        "sizeBytes": 343,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "release",
+            "changes",
+            "summary"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.change-summary",
+          "owner": "docs-team",
+          "status": "stable",
+          "lastReviewedAt": "2026-10-01"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.change-summary"
+          },
+          "owner": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"release\", \"changes\", \"summary\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/change-summary/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.duplicate",
+        "sourcePath": "skills/copy-a/SKILL.md",
+        "contentHash": "sha256:1fee5df56bbfe534a10680611719b4697670fa5184ada9c9c86b7ebd3474e3c7",
+        "sizeBytes": 274,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "headings"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.duplicate",
+          "owner": "docs-team",
+          "status": "stable",
+          "lastReviewedAt": "2026-10-01"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.duplicate"
+          },
+          "owner": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"headings\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/copy-a/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.duplicate",
+        "sourcePath": "skills/copy-b/SKILL.md",
+        "contentHash": "sha256:61855eb3700e75947ded6de323359017165cfa345bc346aa69c1ad4c6d072479",
+        "sizeBytes": 270,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "titles"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.duplicate",
+          "owner": "docs-team",
+          "status": "stable",
+          "lastReviewedAt": "2026-10-01"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.duplicate"
+          },
+          "owner": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"titles\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/copy-b/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.draft-audit",
+        "sourcePath": "skills/draft-audit/SKILL.md",
+        "contentHash": "sha256:62f009f054f260e5e8c46728fd42267b91aeb78f4b734357350c80b48f60a5e1",
+        "sizeBytes": 266,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "release",
+            "audit"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.draft-audit",
+          "owner": "docs-team",
+          "status": "stable"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/draft-audit/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.draft-audit"
+          },
+          "owner": {
+            "path": "skills/draft-audit/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/draft-audit/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/draft-audit/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"release\", \"audit\"]'"
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.legacy-notes",
+        "sourcePath": "skills/legacy-notes/SKILL.md",
+        "contentHash": "sha256:07f99a0d9df2a4178f08d687850c580512f3d1a4604fb452ef83ad5accaa86f0",
+        "sizeBytes": 397,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "release",
+            "notes",
+            "changelog"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [
+            "skill.release-notes"
+          ],
+          "id": "skill.legacy-notes",
+          "owner": "docs-team",
+          "status": "deprecated",
+          "lastReviewedAt": "2026-10-01"
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.legacy-notes"
+          },
+          "owner": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: deprecated"
+          },
+          "tags": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"release\", \"notes\", \"changelog\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          },
+          "superseded_by": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "key": "renma.superseded-by",
+            "startLine": 10,
+            "endLine": 10,
+            "raw": "  renma.superseded-by: '[\"skill.release-notes\"]'"
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": [],
+          "superseded_by": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      },
+      {
+        "id": "skill.release-notes",
+        "sourcePath": "skills/release-notes/SKILL.md",
+        "contentHash": "sha256:2b4683970cc24e65acc36d025c39537a8b997eff9a55971262634f96b3b74796",
+        "sizeBytes": 474,
+        "contentClassification": "text",
+        "markdownParserEligible": true,
+        "ownership": {
+          "declaredOwner": "docs-team",
+          "effectiveOwner": "docs-team",
+          "source": "declared"
+        },
+        "metadata": {
+          "tags": [
+            "release",
+            "notes",
+            "changelog"
+          ],
+          "whenToUse": [],
+          "whenNotToUse": [],
+          "requiresContext": [],
+          "optionalContext": [],
+          "conflicts": [],
+          "supersededBy": [],
+          "id": "skill.release-notes",
+          "owner": "docs-team",
+          "status": "stable",
+          "lastReviewedAt": "2026-10-01",
+          "requiresSkill": [
+            "skill.change-summary"
+          ]
+        },
+        "metadataFields": {
+          "id": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.id",
+            "startLine": 5,
+            "endLine": 5,
+            "raw": "  renma.id: skill.release-notes"
+          },
+          "owner": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.owner",
+            "startLine": 6,
+            "endLine": 6,
+            "raw": "  renma.owner: docs-team"
+          },
+          "status": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.status",
+            "startLine": 7,
+            "endLine": 7,
+            "raw": "  renma.status: stable"
+          },
+          "tags": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.tags",
+            "startLine": 8,
+            "endLine": 8,
+            "raw": "  renma.tags: '[\"release\", \"notes\", \"changelog\"]'"
+          },
+          "last_reviewed_at": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.last-reviewed-at",
+            "startLine": 9,
+            "endLine": 9,
+            "raw": "  renma.last-reviewed-at: \"2026-10-01\""
+          },
+          "requires_skill": {
+            "path": "skills/release-notes/SKILL.md",
+            "key": "renma.requires-skill",
+            "startLine": 11,
+            "endLine": 11,
+            "raw": "  renma.requires-skill: '[\"skill.change-summary\"]'"
+          }
+        },
+        "metadataListItems": {
+          "id": [],
+          "owner": [],
+          "status": [],
+          "tags": [],
+          "last_reviewed_at": [],
+          "requires_skill": []
+        },
+        "kind": "skill",
+        "requiredContext": [],
+        "optionalContext": [],
+        "requiredLens": [],
+        "optionalLens": [],
+        "conflicts": []
+      }
+    ],
+    "dependencies": [
+      {
+        "from": "skill.legacy-notes",
+        "to": "skill.release-notes",
+        "kind": "references",
+        "declaration": "superseded_by",
+        "declarationIndex": 0,
+        "sourcePath": "skills/legacy-notes/SKILL.md",
+        "evidence": {
+          "path": "skills/legacy-notes/SKILL.md",
+          "startLine": 10,
+          "endLine": 10,
+          "snippet": "  renma.superseded-by: '[\"skill.release-notes\"]'"
+        }
+      },
+      {
+        "from": "skill.release-notes",
+        "to": "skill.change-summary",
+        "kind": "requires",
+        "declaration": "requires_skill",
+        "declarationIndex": 0,
+        "sourcePath": "skills/release-notes/SKILL.md",
+        "evidence": {
+          "path": "skills/release-notes/SKILL.md",
+          "startLine": 11,
+          "endLine": 11,
+          "snippet": "  renma.requires-skill: '[\"skill.change-summary\"]'"
+        }
+      }
+    ]
+  },
+  "contextLens": {
+    "enabled": true,
+    "detected": false,
+    "totalLensCount": 0,
+    "validLensCount": 0,
+    "invalidLensCount": 0,
+    "diagnosticCounts": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "definitionPaths": [],
+    "targetReferences": [],
+    "targetPaths": [],
+    "unresolvedTargetReferences": [],
+    "scopeSummary": [],
+    "lenses": []
+  },
+  "diagnostics": []
+}

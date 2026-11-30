@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "renma.graph.v1",
+  "root": "<fixture-root>",
+  "scannedFileCount": 7,
+  "view": "full",
+  "nodeCount": 6,
+  "edgeCount": 2,
+  "nodes": [
+    {
+      "id": "skill.change-summary",
+      "kind": "skill",
+      "sourcePath": "skills/change-summary/SKILL.md",
+      "contentHash": "sha256:5dead51a333c0d5eeb2ff11bd7254c37fbea0647980c00bd8ff4a7711720bbb7",
+      "sizeBytes": 343,
+      "contentClassification": "text",
+      "markdownParserEligible": true,
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "status": "stable",
+      "tags": [
+        "release",
+        "changes",
+        "summary"
+      ]
+    },
+    {
+      "id": "skill.duplicate",
+      "kind": "skill",
+      "sourcePath": "skills/copy-a/SKILL.md",
+      "contentHash": "sha256:1fee5df56bbfe534a10680611719b4697670fa5184ada9c9c86b7ebd3474e3c7",
+      "sizeBytes": 274,
+      "contentClassification": "text",
+      "markdownParserEligible": true,
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "status": "stable",
+      "tags": [
+        "headings"
+      ]
+    },
+    {
+      "id": "skill.duplicate",
+      "kind": "skill",
+      "sourcePath": "skills/copy-b/SKILL.md",
+      "contentHash": "sha256:61855eb3700e75947ded6de323359017165cfa345bc346aa69c1ad4c6d072479",
+      "sizeBytes": 270,
+      "contentClassification": "text",
+      "markdownParserEligible": true,
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "status": "stable",
+      "tags": [
+        "titles"
+      ]
+    },
+    {
+      "id": "skill.draft-audit",
+      "kind": "skill",
+      "sourcePath": "skills/draft-audit/SKILL.md",
+      "contentHash": "sha256:62f009f054f260e5e8c46728fd42267b91aeb78f4b734357350c80b48f60a5e1",
+      "sizeBytes": 266,
+      "contentClassification": "text",
+      "markdownParserEligible": true,
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "status": "stable",
+      "tags": [
+        "release",
+        "audit"
+      ]
+    },
+    {
+      "id": "skill.legacy-notes",
+      "kind": "skill",
+      "sourcePath": "skills/legacy-notes/SKILL.md",
+      "contentHash": "sha256:07f99a0d9df2a4178f08d687850c580512f3d1a4604fb452ef83ad5accaa86f0",
+      "sizeBytes": 397,
+      "contentClassification": "text",
+      "markdownParserEligible": true,
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "status": "deprecated",
+      "tags": [
+        "release",
+        "notes",
+        "changelog"
+      ]
+    },
+    {
+      "id": "skill.release-notes",
+      "kind": "skill",
+      "sourcePath": "skills/release-notes/SKILL.md",
+      "contentHash": "sha256:2b4683970cc24e65acc36d025c39537a8b997eff9a55971262634f96b3b74796",
+      "sizeBytes": 474,
+      "contentClassification": "text",
+      "markdownParserEligible": true,
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "status": "stable",
+      "tags": [
+        "release",
+        "notes",
+        "changelog"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "skill.legacy-notes",
+      "to": "skill.release-notes",
+      "kind": "references",
+      "declaration": "superseded_by",
+      "declarationIndex": 0,
+      "sourcePath": "skills/legacy-notes/SKILL.md",
+      "evidence": {
+        "path": "skills/legacy-notes/SKILL.md",
+        "startLine": 10,
+        "endLine": 10,
+        "snippet": "  renma.superseded-by: '[\"skill.release-notes\"]'"
+      },
+      "resolved": true,
+      "targetId": "skill.release-notes",
+      "targetKind": "skill",
+      "targetPath": "skills/release-notes/SKILL.md"
+    },
+    {
+      "from": "skill.release-notes",
+      "to": "skill.change-summary",
+      "kind": "requires",
+      "declaration": "requires_skill",
+      "declarationIndex": 0,
+      "sourcePath": "skills/release-notes/SKILL.md",
+      "evidence": {
+        "path": "skills/release-notes/SKILL.md",
+        "startLine": 11,
+        "endLine": 11,
+        "snippet": "  renma.requires-skill: '[\"skill.change-summary\"]'"
+      },
+      "resolved": true,
+      "targetId": "skill.change-summary",
+      "targetKind": "skill",
+      "targetPath": "skills/change-summary/SKILL.md"
+    }
+  ]
+}

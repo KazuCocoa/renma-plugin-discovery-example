@@ -1,0 +1,551 @@
+{
+  "schemaVersion": "renma.skill-index.v1",
+  "root": "<fixture-root>",
+  "scannedFileCount": 7,
+  "adoption": {
+    "state": "partial",
+    "discoveryMetadataPresent": true,
+    "repositoryWideAdopted": false,
+    "publishedEntrypointCount": 1,
+    "reason": "discovery-metadata-present-without-repository-adoption"
+  },
+  "coverage": {
+    "scope": "repository",
+    "sourceEntrypointIds": [
+      "skill.release-notes"
+    ],
+    "eligibleSkillCount": 3,
+    "reachableSkillCount": 1,
+    "notReachedSkillCount": 2,
+    "mode": "descriptive",
+    "reason": "partial-adoption-with-effective-published-entrypoint",
+    "complete": null
+  },
+  "summary": {
+    "visibleSkillCount": 6,
+    "routeEligibleSkillCount": 3,
+    "declaredRouteCount": 0,
+    "usableRouteCount": 0,
+    "unresolvedRouteCount": 0,
+    "ambiguousRouteCount": 0,
+    "unresolvedOrAmbiguousRouteCount": 0,
+    "invalidRouteCount": 0,
+    "structuralRootCount": 3,
+    "standaloneSkillCount": 3,
+    "unroutedSkillCount": 2,
+    "publishedEntrypointCount": 1,
+    "reachableSkillCount": 1,
+    "notReachedSkillCount": 2
+  },
+  "skills": [
+    {
+      "identity": "skills/change-summary/SKILL.md",
+      "id": "skill.change-summary",
+      "sourcePath": "skills/change-summary/SKILL.md",
+      "name": "change-summary",
+      "description": "Summarize changes for a release handoff.",
+      "lifecycle": "stable",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "agentSkillsValid": true,
+      "lifecycleActive": true,
+      "effectiveIdUnique": true,
+      "routeEligible": true,
+      "routeEligibilityReasons": [],
+      "publication": {
+        "marker": {
+          "state": "absent",
+          "canonicalKey": "metadata.renma.published-entrypoint",
+          "present": false,
+          "valid": false
+        },
+        "requested": false,
+        "accepted": false,
+        "rejectionReasons": [],
+        "linkedDiagnostics": [
+          {
+            "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+            "evidence": {
+              "path": "skills/change-summary/SKILL.md",
+              "startLine": 3,
+              "endLine": 3,
+              "snippet": "Description should state when the agent should use this skill."
+            }
+          }
+        ]
+      },
+      "structuralRoot": true,
+      "standalone": true,
+      "unrouted": true,
+      "reachability": {
+        "state": "not-reached",
+        "reason": "no-usable-path-from-published-entrypoint",
+        "sourceEntrypointIds": []
+      },
+      "linkedDiagnostics": [
+        {
+          "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+          "evidence": {
+            "path": "skills/change-summary/SKILL.md",
+            "startLine": 3,
+            "endLine": 3,
+            "snippet": "Description should state when the agent should use this skill."
+          }
+        }
+      ]
+    },
+    {
+      "identity": "skills/copy-a/SKILL.md",
+      "id": "skill.duplicate",
+      "sourcePath": "skills/copy-a/SKILL.md",
+      "name": "copy-a",
+      "description": "Compare draft headings.",
+      "lifecycle": "stable",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "agentSkillsValid": true,
+      "lifecycleActive": true,
+      "effectiveIdUnique": false,
+      "routeEligible": false,
+      "routeEligibilityReasons": [
+        "duplicate-source-id"
+      ],
+      "publication": {
+        "marker": {
+          "state": "absent",
+          "canonicalKey": "metadata.renma.published-entrypoint",
+          "present": false,
+          "valid": false
+        },
+        "requested": false,
+        "accepted": false,
+        "rejectionReasons": [],
+        "linkedDiagnostics": [
+          {
+            "code": "META-DUPLICATE-ASSET-ID",
+            "evidence": {
+              "path": "skills/copy-a/SKILL.md",
+              "startLine": 5,
+              "endLine": 5,
+              "snippet": "  renma.id: skill.duplicate"
+            }
+          },
+          {
+            "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+            "evidence": {
+              "path": "skills/copy-a/SKILL.md",
+              "startLine": 3,
+              "endLine": 3,
+              "snippet": "Description should state when the agent should use this skill."
+            }
+          }
+        ]
+      },
+      "structuralRoot": false,
+      "standalone": false,
+      "unrouted": false,
+      "reachability": {
+        "state": "not-evaluated",
+        "reason": "skill-not-discovery-eligible",
+        "sourceEntrypointIds": []
+      },
+      "linkedDiagnostics": [
+        {
+          "code": "META-DUPLICATE-ASSET-ID",
+          "evidence": {
+            "path": "skills/copy-a/SKILL.md",
+            "startLine": 5,
+            "endLine": 5,
+            "snippet": "  renma.id: skill.duplicate"
+          }
+        },
+        {
+          "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+          "evidence": {
+            "path": "skills/copy-a/SKILL.md",
+            "startLine": 3,
+            "endLine": 3,
+            "snippet": "Description should state when the agent should use this skill."
+          }
+        }
+      ]
+    },
+    {
+      "identity": "skills/copy-b/SKILL.md",
+      "id": "skill.duplicate",
+      "sourcePath": "skills/copy-b/SKILL.md",
+      "name": "copy-b",
+      "description": "Compare draft titles.",
+      "lifecycle": "stable",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "agentSkillsValid": true,
+      "lifecycleActive": true,
+      "effectiveIdUnique": false,
+      "routeEligible": false,
+      "routeEligibilityReasons": [
+        "duplicate-source-id"
+      ],
+      "publication": {
+        "marker": {
+          "state": "absent",
+          "canonicalKey": "metadata.renma.published-entrypoint",
+          "present": false,
+          "valid": false
+        },
+        "requested": false,
+        "accepted": false,
+        "rejectionReasons": [],
+        "linkedDiagnostics": [
+          {
+            "code": "META-DUPLICATE-ASSET-ID",
+            "evidence": {
+              "path": "skills/copy-b/SKILL.md",
+              "startLine": 5,
+              "endLine": 5,
+              "snippet": "  renma.id: skill.duplicate"
+            }
+          },
+          {
+            "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+            "evidence": {
+              "path": "skills/copy-b/SKILL.md",
+              "startLine": 3,
+              "endLine": 3,
+              "snippet": "Description should state when the agent should use this skill."
+            }
+          }
+        ]
+      },
+      "structuralRoot": false,
+      "standalone": false,
+      "unrouted": false,
+      "reachability": {
+        "state": "not-evaluated",
+        "reason": "skill-not-discovery-eligible",
+        "sourceEntrypointIds": []
+      },
+      "linkedDiagnostics": [
+        {
+          "code": "META-DUPLICATE-ASSET-ID",
+          "evidence": {
+            "path": "skills/copy-b/SKILL.md",
+            "startLine": 5,
+            "endLine": 5,
+            "snippet": "  renma.id: skill.duplicate"
+          }
+        },
+        {
+          "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+          "evidence": {
+            "path": "skills/copy-b/SKILL.md",
+            "startLine": 3,
+            "endLine": 3,
+            "snippet": "Description should state when the agent should use this skill."
+          }
+        }
+      ]
+    },
+    {
+      "identity": "skills/draft-audit/SKILL.md",
+      "id": "skill.draft-audit",
+      "sourcePath": "skills/draft-audit/SKILL.md",
+      "name": "draft-audit",
+      "description": "Audit release notes before review.",
+      "lifecycle": "stable",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "agentSkillsValid": true,
+      "lifecycleActive": true,
+      "effectiveIdUnique": true,
+      "routeEligible": true,
+      "routeEligibilityReasons": [],
+      "publication": {
+        "marker": {
+          "state": "absent",
+          "canonicalKey": "metadata.renma.published-entrypoint",
+          "present": false,
+          "valid": false
+        },
+        "requested": false,
+        "accepted": false,
+        "rejectionReasons": [],
+        "linkedDiagnostics": [
+          {
+            "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+            "evidence": {
+              "path": "skills/draft-audit/SKILL.md",
+              "startLine": 3,
+              "endLine": 3,
+              "snippet": "Description should state when the agent should use this skill."
+            }
+          }
+        ]
+      },
+      "structuralRoot": true,
+      "standalone": true,
+      "unrouted": true,
+      "reachability": {
+        "state": "not-reached",
+        "reason": "no-usable-path-from-published-entrypoint",
+        "sourceEntrypointIds": []
+      },
+      "linkedDiagnostics": [
+        {
+          "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+          "evidence": {
+            "path": "skills/draft-audit/SKILL.md",
+            "startLine": 3,
+            "endLine": 3,
+            "snippet": "Description should state when the agent should use this skill."
+          }
+        }
+      ]
+    },
+    {
+      "identity": "skills/legacy-notes/SKILL.md",
+      "id": "skill.legacy-notes",
+      "sourcePath": "skills/legacy-notes/SKILL.md",
+      "name": "legacy-notes",
+      "description": "Draft release notes changelog release notes from changes.",
+      "lifecycle": "deprecated",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "agentSkillsValid": true,
+      "lifecycleActive": false,
+      "effectiveIdUnique": true,
+      "routeEligible": false,
+      "routeEligibilityReasons": [
+        "inactive-source"
+      ],
+      "publication": {
+        "marker": {
+          "state": "absent",
+          "canonicalKey": "metadata.renma.published-entrypoint",
+          "present": false,
+          "valid": false
+        },
+        "requested": false,
+        "accepted": false,
+        "rejectionReasons": [],
+        "linkedDiagnostics": [
+          {
+            "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+            "evidence": {
+              "path": "skills/legacy-notes/SKILL.md",
+              "startLine": 3,
+              "endLine": 3,
+              "snippet": "Description should state when the agent should use this skill."
+            }
+          }
+        ]
+      },
+      "structuralRoot": false,
+      "standalone": false,
+      "unrouted": false,
+      "reachability": {
+        "state": "not-evaluated",
+        "reason": "skill-not-discovery-eligible",
+        "sourceEntrypointIds": []
+      },
+      "linkedDiagnostics": [
+        {
+          "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+          "evidence": {
+            "path": "skills/legacy-notes/SKILL.md",
+            "startLine": 3,
+            "endLine": 3,
+            "snippet": "Description should state when the agent should use this skill."
+          }
+        }
+      ]
+    },
+    {
+      "identity": "skills/release-notes/SKILL.md",
+      "id": "skill.release-notes",
+      "sourcePath": "skills/release-notes/SKILL.md",
+      "name": "release-notes",
+      "description": "Draft release notes from merged changes.",
+      "lifecycle": "stable",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "agentSkillsValid": true,
+      "lifecycleActive": true,
+      "effectiveIdUnique": true,
+      "routeEligible": true,
+      "routeEligibilityReasons": [],
+      "publication": {
+        "marker": {
+          "state": "valid",
+          "canonicalKey": "metadata.renma.published-entrypoint",
+          "present": true,
+          "valid": true,
+          "evidence": {
+            "path": "skills/release-notes/SKILL.md",
+            "startLine": 10,
+            "endLine": 10,
+            "snippet": "  renma.published-entrypoint: \"true\""
+          },
+          "rawValue": "true"
+        },
+        "requested": true,
+        "accepted": true,
+        "rejectionReasons": [],
+        "linkedDiagnostics": [
+          {
+            "code": "DISCOVERY-ENTRYPOINT-WITHOUT-USABLE-BOUNDARIES",
+            "evidence": {
+              "path": "skills/release-notes/SKILL.md",
+              "startLine": 3,
+              "endLine": 3,
+              "snippet": "Description should state when the agent should use this skill."
+            }
+          },
+          {
+            "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+            "evidence": {
+              "path": "skills/release-notes/SKILL.md",
+              "startLine": 3,
+              "endLine": 3,
+              "snippet": "Description should state when the agent should use this skill."
+            }
+          }
+        ]
+      },
+      "structuralRoot": true,
+      "standalone": true,
+      "unrouted": false,
+      "reachability": {
+        "state": "reachable",
+        "reason": "published-entrypoint",
+        "sourceEntrypointIds": [
+          "skill.release-notes"
+        ],
+        "minimumDepth": 0
+      },
+      "linkedDiagnostics": [
+        {
+          "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+          "evidence": {
+            "path": "skills/release-notes/SKILL.md",
+            "startLine": 3,
+            "endLine": 3,
+            "snippet": "Description should state when the agent should use this skill."
+          }
+        }
+      ]
+    }
+  ],
+  "routes": [],
+  "publishedEntrypointIds": [
+    "skill.release-notes"
+  ],
+  "reachableDiscoveryEligibleSkillIds": [
+    "skill.release-notes"
+  ],
+  "notReachedDiscoveryEligibleSkillIds": [
+    "skill.change-summary",
+    "skill.draft-audit"
+  ],
+  "structuralRootIds": [
+    "skill.change-summary",
+    "skill.draft-audit",
+    "skill.release-notes"
+  ],
+  "standaloneSkillIds": [
+    "skill.change-summary",
+    "skill.draft-audit",
+    "skill.release-notes"
+  ],
+  "unroutedSkillIds": [
+    "skill.change-summary",
+    "skill.draft-audit"
+  ],
+  "diagnostics": {
+    "repository": [],
+    "discovery": [
+      {
+        "code": "DISCOVERY-ENTRYPOINT-WITHOUT-USABLE-BOUNDARIES",
+        "severity": "warning",
+        "path": "skills/release-notes/SKILL.md",
+        "message": "Published entrypoint \"skill.release-notes\" lacks deterministic first-hop boundary evidence for: positive usage boundary. Improve the source Skill's bounded responsibility; do not remove publication solely to suppress this warning.",
+        "evidence": {
+          "path": "skills/release-notes/SKILL.md",
+          "startLine": 3,
+          "endLine": 3,
+          "snippet": "Description should state when the agent should use this skill."
+        },
+        "repairConstraints": [
+          {
+            "kind": "must_preserve",
+            "text": "Preserve the intended published first-hop responsibility and its routing semantics."
+          },
+          {
+            "kind": "must_not_change",
+            "text": "Do not remove publication solely to suppress a boundary-quality warning or publish every structural root automatically."
+          },
+          {
+            "kind": "allowed_change",
+            "text": "Improve the canonical Agent Skills description with the deterministically missing capability or selection boundary."
+          }
+        ],
+        "verificationSteps": [
+          {
+            "text": "Preserve the valid publication marker, improve the canonical Agent Skills description, and inspect the Discovery graph again.",
+            "command": "renma graph . --view discovery --format json",
+            "expected": "The Skill remains an effective published entrypoint and publication was not removed merely to suppress the boundary warning."
+          },
+          {
+            "text": "Run Renma scan and confirm the deterministic description-boundary evidence is repaired.",
+            "command": "renma scan . --format json",
+            "expected": "The originating RN-SKILL-* boundary issue and DISCOVERY-ENTRYPOINT-WITHOUT-USABLE-BOUNDARIES are absent while the Skill remains published."
+          }
+        ],
+        "llmHint": "Preserve the intended published first-hop responsibility and add the missing deterministic capability or selection boundary to the canonical Agent Skills description. Passing this warning is not proof of semantic completeness.",
+        "details": {
+          "sourceId": "skill.release-notes",
+          "sourcePath": "skills/release-notes/SKILL.md",
+          "metadataKey": "metadata.renma.published-entrypoint",
+          "missingBoundaries": [
+            "positive usage boundary"
+          ],
+          "publicationMarkerEvidence": {
+            "path": "skills/release-notes/SKILL.md",
+            "startLine": 10,
+            "endLine": 10,
+            "snippet": "  renma.published-entrypoint: \"true\""
+          },
+          "linkedDiagnostics": [
+            {
+              "code": "RN-SKILL-DESCRIPTION-MISSING-USAGE-BOUNDARY",
+              "evidence": {
+                "path": "skills/release-notes/SKILL.md",
+                "startLine": 3,
+                "endLine": 3,
+                "snippet": "Description should state when the agent should use this skill."
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

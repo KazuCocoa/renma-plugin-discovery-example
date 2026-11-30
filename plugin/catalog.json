@@ -1,0 +1,242 @@
+{
+  "format": 1,
+  "pluginVersion": "0.1.0",
+  "sourceRevision": "38ecb946dde4f34e0c3bf313c4058671bfe46db4",
+  "renmaRevision": "6e2c221ac004a5a178e3d043de0dea93de8e06ed",
+  "entries": [
+    {
+      "id": "skill.change-summary",
+      "name": "change-summary",
+      "description": "Summarize changes for a release handoff.",
+      "sourcePath": "skills/change-summary/SKILL.md",
+      "packagePath": "library/skills/change-summary/SKILL.md",
+      "digest": "sha256:5dead51a333c0d5eeb2ff11bd7254c37fbea0647980c00bd8ff4a7711720bbb7",
+      "tags": [
+        "release",
+        "changes",
+        "summary"
+      ],
+      "whenToUse": [
+        "Use for a short internal summary."
+      ],
+      "whenNotToUse": [
+        "Exclude customer announcements."
+      ],
+      "scope": "docs",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "lifecycle": "stable",
+      "supersededBy": [],
+      "review": {
+        "date": "2026-10-01",
+        "line": 9
+      },
+      "unique": true,
+      "valid": true,
+      "routing": {
+        "eligible": true,
+        "published": false,
+        "reachability": "not-reached"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "skill.duplicate",
+      "name": "copy-a",
+      "description": "Compare draft headings.",
+      "sourcePath": "skills/copy-a/SKILL.md",
+      "packagePath": "library/skills/copy-a/SKILL.md",
+      "digest": "sha256:1fee5df56bbfe534a10680611719b4697670fa5184ada9c9c86b7ebd3474e3c7",
+      "tags": [
+        "headings"
+      ],
+      "whenToUse": [
+        "Draft headings only."
+      ],
+      "whenNotToUse": [
+        "No publishing."
+      ],
+      "scope": "docs",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "lifecycle": "stable",
+      "supersededBy": [],
+      "review": {
+        "date": "2026-10-01",
+        "line": 9
+      },
+      "unique": false,
+      "valid": true,
+      "routing": {
+        "eligible": false,
+        "published": false,
+        "reachability": "not-evaluated"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "skill.duplicate",
+      "name": "copy-b",
+      "description": "Compare draft titles.",
+      "sourcePath": "skills/copy-b/SKILL.md",
+      "packagePath": "library/skills/copy-b/SKILL.md",
+      "digest": "sha256:61855eb3700e75947ded6de323359017165cfa345bc346aa69c1ad4c6d072479",
+      "tags": [
+        "titles"
+      ],
+      "whenToUse": [
+        "Draft titles only."
+      ],
+      "whenNotToUse": [
+        "No publishing."
+      ],
+      "scope": "docs",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "lifecycle": "stable",
+      "supersededBy": [],
+      "review": {
+        "date": "2026-10-01",
+        "line": 9
+      },
+      "unique": false,
+      "valid": true,
+      "routing": {
+        "eligible": false,
+        "published": false,
+        "reachability": "not-evaluated"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "skill.draft-audit",
+      "name": "draft-audit",
+      "description": "Audit release notes before review.",
+      "sourcePath": "skills/draft-audit/SKILL.md",
+      "packagePath": "library/skills/draft-audit/SKILL.md",
+      "digest": "sha256:62f009f054f260e5e8c46728fd42267b91aeb78f4b734357350c80b48f60a5e1",
+      "tags": [
+        "release",
+        "audit"
+      ],
+      "whenToUse": [
+        "Unreviewed audit prototype."
+      ],
+      "whenNotToUse": [
+        "No publishing."
+      ],
+      "scope": "docs",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "lifecycle": "stable",
+      "supersededBy": [],
+      "review": null,
+      "unique": true,
+      "valid": true,
+      "routing": {
+        "eligible": true,
+        "published": false,
+        "reachability": "not-reached"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "skill.legacy-notes",
+      "name": "legacy-notes",
+      "description": "Draft release notes changelog release notes from changes.",
+      "sourcePath": "skills/legacy-notes/SKILL.md",
+      "packagePath": "library/skills/legacy-notes/SKILL.md",
+      "digest": "sha256:07f99a0d9df2a4178f08d687850c580512f3d1a4604fb452ef83ad5accaa86f0",
+      "tags": [
+        "release",
+        "notes",
+        "changelog"
+      ],
+      "whenToUse": [
+        "Historical release notes only."
+      ],
+      "whenNotToUse": [
+        "Retired workflow."
+      ],
+      "scope": "docs",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "lifecycle": "deprecated",
+      "supersededBy": [
+        "skill.release-notes"
+      ],
+      "review": {
+        "date": "2026-10-01",
+        "line": 9
+      },
+      "unique": true,
+      "valid": true,
+      "routing": {
+        "eligible": false,
+        "published": false,
+        "reachability": "not-evaluated"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "skill.release-notes",
+      "name": "release-notes",
+      "description": "Draft release notes from merged changes.",
+      "sourcePath": "skills/release-notes/SKILL.md",
+      "packagePath": "library/skills/release-notes/SKILL.md",
+      "digest": "sha256:2b4683970cc24e65acc36d025c39537a8b997eff9a55971262634f96b3b74796",
+      "tags": [
+        "release",
+        "notes",
+        "changelog"
+      ],
+      "whenToUse": [
+        "Use for drafting a public changelog."
+      ],
+      "whenNotToUse": [
+        "Do not publish releases."
+      ],
+      "scope": "docs",
+      "ownership": {
+        "declaredOwner": "docs-team",
+        "effectiveOwner": "docs-team",
+        "source": "declared"
+      },
+      "lifecycle": "stable",
+      "supersededBy": [],
+      "review": {
+        "date": "2026-10-01",
+        "line": 9
+      },
+      "unique": true,
+      "valid": true,
+      "routing": {
+        "eligible": true,
+        "published": true,
+        "reachability": "reachable"
+      },
+      "dependencies": [
+        {
+          "targetId": "skill.change-summary",
+          "targetPath": "skills/change-summary/SKILL.md",
+          "resolved": true
+        }
+      ]
+    }
+  ]
+}
