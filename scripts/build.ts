@@ -1,5 +1,5 @@
 import { execFileSync, spawnSync } from 'node:child_process';
-import { cpSync, mkdtempSync, readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync } from 'node:fs';
+import { cpSync, lstatSync, mkdtempSync, readFileSync, writeFileSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve, relative } from 'node:path';
 import { digest, eligible } from '../plugin/discover.ts';
@@ -7,14 +7,14 @@ import { digest, eligible } from '../plugin/discover.ts';
 const root = resolve(import.meta.dirname,'..');
 process.chdir(root);
 const plugin = join(root,'plugin');
-const pin = '6e2c221ac004a5a178e3d043de0dea93de8e06ed';
+const pin = 'e863e29b4486d04a0727232486fc359eea561625';
 const rev = readFileSync('fixtures.rev','utf8').trim();
 const version = JSON.parse(readFileSync('package.json','utf8')).version;
 const json = (path: string, data: unknown) => writeFileSync(path,JSON.stringify(data,null,2)+'\n');
 const read = (path: string) => JSON.parse(readFileSync(path,'utf8'));
 const renma = process.env.RENMA_CLI;
 if (!renma || !/^[a-f0-9]{40}$/.test(rev)) throw Error('Provide RENMA_CLI and a full fixtures.rev');
-if (execFileSync(process.execPath,[renma,'--version'],{encoding:'utf8'}).trim() !== '0.44.1') throw Error('Expected Renma 0.44.1');
+if (execFileSync(process.execPath,[renma,'--version'],{encoding:'utf8'}).trim() !== '0.44.0') throw Error('Expected Renma 0.44.0');
 const temp = mkdtempSync(join(tmpdir(),'discovery-'));
 try {
   const archive = execFileSync('git',['archive',rev,'fixtures','policy.json']);
@@ -52,7 +52,7 @@ try {
       packagePath:'library/'+s.sourcePath,digest:hash,tags:m.tags,
       whenToUse:overlay?.whenToUse ?? m.whenToUse,whenNotToUse:overlay?.whenNotToUse ?? m.whenNotToUse,
       scope:overlay?.scope ?? null,ownership:s.ownership,lifecycle:s.lifecycle,supersededBy:m.supersededBy,
-      review:m.lastReviewedAt && m && c.metadataFields.last_reviewed_at ?
+      review:m.lastReviewedAt && c.metadataFields.last_reviewed_at ?
         {date:m.lastReviewedAt,line:c.metadataFields.last_reviewed_at.startLine} : null,
       unique:s.effectiveIdUnique,valid:s.agentSkillsValid,
       routing:{eligible:s.routeEligible,published:s.publication.accepted,reachability:s.reachability.state},
@@ -76,7 +76,7 @@ try {
       const path = join(dir,name);
       const key = relative(plugin,path);
       if (key==='release.json') continue;
-      const item = readdirSync(dir,{withFileTypes:true}).find(item => item.name===name)!;
+      const item = lstatSync(path);
       if (item.isDirectory()) collect(path);
       else if (item.isFile()) files[key]=digest(readFileSync(path));
       else throw Error('Unexpected package member: '+key);

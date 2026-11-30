@@ -1,0 +1,50 @@
+[
+  {
+    "discoveryListings": 1,
+    "payloadNames": [],
+    "bodyMarkers": []
+  },
+  {
+    "discoveryListings": 1,
+    "payloadNames": [],
+    "bodyMarkers": [
+      "skills/discovery/SKILL.md"
+    ]
+  },
+  {
+    "discoveryListings": 1,
+    "payloadNames": [
+      "release-notes",
+      "change-summary"
+    ],
+    "bodyMarkers": [
+      "skills/discovery/SKILL.md",
+      "CATALOG.md"
+    ]
+  },
+  {
+    "discoveryListings": 1,
+    "payloadNames": [
+      "release-notes",
+      "change-summary"
+    ],
+    "bodyMarkers": [
+      "skills/discovery/SKILL.md",
+      "CATALOG.md",
+      "library/skills/release-notes/SKILL.md"
+    ]
+  },
+  {
+    "discoveryListings": 1,
+    "payloadNames": [
+      "release-notes",
+      "change-summary"
+    ],
+    "bodyMarkers": [
+      "skills/discovery/SKILL.md",
+      "CATALOG.md",
+      "library/skills/release-notes/SKILL.md",
+      "library/skills/release-notes/format.md"
+    ]
+  }
+]

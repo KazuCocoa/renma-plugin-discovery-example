@@ -33,6 +33,7 @@ const order = (a: string, b: string) => a < b ? -1 : a > b ? 1 : 0;
 
 export function search(root: string, query: string, scope = 'docs', verify = false) {
   const release = JSON.parse(readFileSync(resolve(root,'release.json'),'utf8'));
+  checked(root,'skills/discovery/SKILL.md',release.files['skills/discovery/SKILL.md']);
   const catalog = JSON.parse(checked(root,'catalog.json',release.files['catalog.json']).toString());
   if (catalog.format !== 1 || catalog.pluginVersion !== release.version || catalog.sourceRevision !== release.sourceRevision)
     throw Error('stale or unsupported catalog');

@@ -1,0 +1,27 @@
+name: Verify discovery package
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/checkout@v4
+        with:
+          repository: KazuCocoa/renma
+          ref: e863e29b4486d04a0727232486fc359eea561625
+          path: .renma
+      - run: npm ci && npm run build
+        working-directory: .renma
+      - run: |
+          export RENMA_CLI="$PWD/.renma/dist/index.js"
+          npm run build
+          npm run verify
+          npm test
+          git diff --exit-code -- evidence plugin

@@ -1,0 +1,50 @@
+[
+  {
+    "discoveryListings": 1,
+    "payloadNames": [],
+    "visibleMarkers": []
+  },
+  {
+    "discoveryListings": 1,
+    "payloadNames": [],
+    "visibleMarkers": [
+      "Resolve the plugin root"
+    ]
+  },
+  {
+    "discoveryListings": 1,
+    "payloadNames": [
+      "release-notes",
+      "change-summary"
+    ],
+    "visibleMarkers": [
+      "Resolve the plugin root",
+      "BM25: draft, release, notes"
+    ]
+  },
+  {
+    "discoveryListings": 1,
+    "payloadNames": [
+      "release-notes",
+      "change-summary"
+    ],
+    "visibleMarkers": [
+      "Resolve the plugin root",
+      "BM25: draft, release, notes",
+      "Group merged changes by audience."
+    ]
+  },
+  {
+    "discoveryListings": 1,
+    "payloadNames": [
+      "release-notes",
+      "change-summary"
+    ],
+    "visibleMarkers": [
+      "Resolve the plugin root",
+      "BM25: draft, release, notes",
+      "Group merged changes by audience.",
+      "one sentence per user-visible change"
+    ]
+  }
+]
