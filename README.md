@@ -18,12 +18,12 @@ The first search returns `skill.release-notes` (draft, release, notes), then `sk
 
 ## Rebuild from the two pins
 
-The [Renma pin](https://github.com/KazuCocoa/renma/commit/e863e29b4486d04a0727232486fc359eea561625) is the public v0.44.0 commit. [fixtures.rev](fixtures.rev) pins the source and author overlay in this repository. Use a checkout with its Git history. From the example repository, in a POSIX shell:
+The [Renma pin](https://github.com/KazuCocoa/renma/commit/42bd8b0b1eb8252cd040cb1e39458223c9908a43) is the public v0.44.1 commit. [fixtures.rev](fixtures.rev) pins the source and author overlay in this repository. Use a checkout with its Git history. From the example repository, in a POSIX shell:
 
 ```sh
 renma_dir=$(mktemp -d)
 git clone https://github.com/KazuCocoa/renma.git "$renma_dir"
-git -C "$renma_dir" checkout --detach e863e29b4486d04a0727232486fc359eea561625
+git -C "$renma_dir" checkout --detach 42bd8b0b1eb8252cd040cb1e39458223c9908a43
 (cd "$renma_dir" && npm ci && npm run build)
 export RENMA_CLI="$renma_dir/dist/index.js"
 npm run build

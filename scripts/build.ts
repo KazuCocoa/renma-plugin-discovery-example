@@ -15,7 +15,7 @@ import { digest, eligible } from "../plugin/discover.ts";
 const root = resolve(import.meta.dirname, "..");
 process.chdir(root);
 const plugin = join(root, "plugin");
-const pin = "e863e29b4486d04a0727232486fc359eea561625";
+const pin = "42bd8b0b1eb8252cd040cb1e39458223c9908a43";
 const rev = readFileSync("fixtures.rev", "utf8").trim();
 const version = JSON.parse(readFileSync("package.json", "utf8")).version;
 const json = (path: string, data: unknown) =>
@@ -27,9 +27,9 @@ if (!renma || !/^[a-f0-9]{40}$/.test(rev))
 if (
   execFileSync(process.execPath, [renma, "--version"], {
     encoding: "utf8",
-  }).trim() !== "0.44.0"
+  }).trim() !== "0.44.1"
 )
-  throw Error("Expected Renma 0.44.0");
+  throw Error("Expected Renma 0.44.1");
 const temp = mkdtempSync(join(tmpdir(), "discovery-"));
 try {
   const archive = execFileSync("git", [

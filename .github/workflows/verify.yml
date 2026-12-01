@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: KazuCocoa/renma
-          ref: e863e29b4486d04a0727232486fc359eea561625
+          ref: 42bd8b0b1eb8252cd040cb1e39458223c9908a43
           path: .renma
       - run: npm ci && npm run build
         working-directory: .renma
